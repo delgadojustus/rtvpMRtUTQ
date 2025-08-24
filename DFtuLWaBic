@@ -1,0 +1,8 @@
+```python
+import random
+
+animals = ["dog", "cat", "bird", "fish", "rabbit"]
+selected_animal = random.choice(animals)
+
+print(f"My favorite animal is: {selected_animal}")
+```
